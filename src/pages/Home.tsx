@@ -49,55 +49,18 @@ export default function Home() {
           p: 1,
         }}
       >
-        <Grid size={6}>
+        <Grid size={12}>
           <Hero />
         </Grid>
-        <Grid size={6}>
+        <Grid size={12}>
           <About />
         </Grid>
-        <Grid size={6}>
+        <Grid size={12}>
           <Projects />
         </Grid>
-        <Grid size={6}>
+        <Grid size={12}>
           <Contact />
         </Grid>
-        <Grid size={6}>
-          <Hero />
-        </Grid>
-        <Grid size={6}>
-          <About />
-        </Grid>
-        <Grid size={6}>
-          <Projects />
-        </Grid>
-        <Grid size={6}>
-          <Contact />
-        </Grid>
-        <Grid size={6}>
-          <Hero />
-        </Grid>
-        <Grid size={6}>
-          <About />
-        </Grid>
-        <Grid size={6}>
-          <Projects />
-        </Grid>
-        <Grid size={6}>
-          <Contact />
-        </Grid>
-        <Grid size={6}>
-          <Hero />
-        </Grid>
-        <Grid size={6}>
-          <About />
-        </Grid>
-        <Grid size={6}>
-          <Projects />
-        </Grid>
-        <Grid size={6}>
-          <Contact />
-        </Grid>
-        {/* repeat */}
       </Grid>
     </Grid>
   );
